@@ -1,0 +1,1 @@
+Nyúlfejes kő a Régi ösvényen. Tanulmányi modell: 4 elem (2 gömb, 2 kúp), 0.8 m magas, szürke és fekete, sima, festett, textúra nélkül, 1 napja áll ott. Saját másolat: 4 elem (2 gömb, 2 kúp), 0.9 m magas, szürke-fekete, textúra nélkül, x=-43.56, z=47.13 a Régi ösvényen, mellettük egy barna pihenőpad. Mogyoróval körbejárva az ösvényt a köveket és a nyúlfejet néztem közbe.

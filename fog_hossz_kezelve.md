@@ -1,0 +1,1 @@
+A fésű fog hossza a 523 Hz frekvenciából 18,94 mm, ami a karton 7 mm-ös értékét helyesen magyarázza, mivel a karton a másodlagos, nem a fizikai fésű specifikációját tartalmazza.
